@@ -1,4 +1,4 @@
-# K. pneumoniae body-site prediction from AMR gene content
+# *K. pneumoniae* body-site prediction from AMR gene content
 
 Predicting the infection body site of *Klebsiella pneumoniae* isolates from targeted accessory-genome markers — AMR gene content, extended with Kleborate virulence and capsule calls — rather than a full accessory-genome (pangenome) matrix, using public data from the EBI AMR Portal and Zenodo.
 
