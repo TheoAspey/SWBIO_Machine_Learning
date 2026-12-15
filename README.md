@@ -1,6 +1,6 @@
 # *K. pneumoniae* body-site prediction from AMR gene content
 
-Predicting the infection body site of *Klebsiella pneumoniae* isolates from targeted genome markers of AMR content, extended with Kleborate virulence and capsule calls, using public data from the EBI AMR Portal and Zenodo.
+Predicting the infection body site of *Klebsiella pneumoniae* isolates from targeted genome markers of AMR content, extended with Kleborate virulence and capsule calls, using public data from the EBI AMR Portal and Zenodo. Please read the `Report.docx` for more information and results.
 
 ## How to run
 
