@@ -4,7 +4,8 @@ Predicting the infection body site of *Klebsiella pneumoniae* isolates from targ
 
 ## How to run
 
-Open `Klebsiella_body_site_prediction_SWBIO_ML.ipynb` in Jupyter or Google Colab and run the cells from top to bottom. The full run takes roughly 10 minutes, mostly the permutation-importance step and the Kleborate download.
+Open `Klebsiella_body_site_prediction_SWBIO_ML.ipynb` in Jupyter or Google Colab and run the cells from top to bottom. 
+The full run takes roughly 10 minutes, mostly the permutation-importance step and the Kleborate download.
 
 ## Dependencies / install
 
