@@ -8,11 +8,7 @@ Open `Klebsiella_body_site_prediction_clean.ipynb` in Jupyter or Google Colab an
 
 ## Dependencies / install
 
-```
-pip install polars pyarrow scikit-learn openpyxl pandas numpy matplotlib
-```
-
-Google Colab already has most of these; `openpyxl` and `polars` may need installing. The notebook's first cell (`!pip -q install polars pyarrow scikit-learn openpyxl`) handles this.
+The notebook's first cell (`!pip -q install polars pyarrow scikit-learn openpyxl`) handles this.
 
 ## Data
 
