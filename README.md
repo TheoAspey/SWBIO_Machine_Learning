@@ -2,8 +2,6 @@
 
 Predicting the infection body site of *Klebsiella pneumoniae* isolates from targeted genome markers of AMR content, extended with Kleborate virulence and capsule calls, rather than a full accessory-genome (pangenome) matrix, using public data from the EBI AMR Portal and Zenodo.
 
-Repository: https://github.com/[your-username]/[repo-name]
-
 ## How to run
 
 Open `Klebsiella_body_site_prediction_clean.ipynb` in Jupyter or Google Colab and run the cells from top to bottom. The full run takes roughly 10 minutes, mostly the permutation-importance step and the Kleborate download.
